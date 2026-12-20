@@ -1,0 +1,138 @@
+INFO:     127.0.0.1:52618 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52618 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61693 - "GET /static/js/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61693 - "GET /static/js/api.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52618 - "GET /static/js/render.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52618 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52618 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55703 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61118 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61118 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61118 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58959 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64581 - "GET /health HTTP/1.1" 200 OK
+
+INSIDE FLIGHT AGENT
+
+
+AIRPORTS: DAC — Dhaka / Hazrat Shahjalal International Airport (Dhaka · BD)
+DEL — Indira Gandhi International Airport (New Delhi · IN)
+NRT — Narita International Airport (Tokyo · JP)
+JFK — John F Kennedy International Airport (New York · US)
+LHR — London Heathrow Airport (London · GB)
+DXB — Dubai International Airport (Dubai · AE)
+SIN — Singapore Changi International Airport (Singapore · SG)
+KUL — Kuala Lumpur International Airport (Kuala Lumpur · MY)
+BKK — Suvarnabhumi Airport (Bangkok · TH)
+CGK — Soekarno-Hatta International Airport (Jakarta · ID)
+PEK — Beijing Capital International Airport (Beijing · CN)
+ICN — Incheon International Airport (Seoul · KR)
+KTM — Tribhuvan International Airport (Kathmandu · NP)
+DOH — Hamad International Airport (Doha · QA)
+JED — King Abdulaziz International Airport (Jeddah · SA)
+IST — Istanbul Airport (Istanbul · TR)
+YYZ — Toronto Pearson International Airport (Mississauga · CA)
+SYD — Sydney Kingsford Smith International Airport (Sydney · AU)
+FRA — Frankfurt am Main International Airport (Frankfurt am Main · DE)
+CDG — Charles de Gaulle International Airport (Paris · FR)
+FCO — Leonardo Da Vinci (Fiumicino) International Airport (Rome · IT)
+MAD — Madrid Barajas International Airport (Madrid · ES)
+BOM — Chhatrapati Shivaji International Airport (Mumbai · IN)
+CCU — Netaji Subhash Chandra Bose International Airport (Kolkata · IN)
+MAA — Chennai International Airport (Chennai · IN)
+BLR — Bengaluru International Airport (Bangalore · IN)
+KIX — Kansai International Airport (Osaka · JP)
+
+AIRLINES: SQ — Singapore Airlines
+BU — CAA
+X1 — caa
+VF — AJet
+3S — DHL Air
+QR — Qatar Airways
+AA — American Airlines
+KQ — Kenya Airways
+JL — Japan Airlines
+EI — Aer Lingus
+XQ — SunExpress
+UA — United Airlines
+LH — Lufthansa
+AC — Air Canada
+BT — airBaltic
+FD — AirAsia
+FB — Bulgaria Air
+UL — SriLankan Airlines
+VA — Virgin Australia
+IB — Iberia
+KM — Air Malta
+MH — Malaysia Airlines
+WB — RwandAir
+B6 — JetBlue
+AS — AlphaSky
+INFO:     127.0.0.1:55870 - "POST /api/travel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63049 - "POST /api/chat HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64983 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61971 - "POST /api/travel HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:61975 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60380 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64003 - "GET /api/travel HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:64003 - "GET /favicon.ico HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57486 - "POST /api/travel HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50830 - "GET /favicon.ico HTTP/1.1" 200 OK
+
+INSIDE FLIGHT AGENT
+
+
+AIRPORTS: DAC — Dhaka / Hazrat Shahjalal International Airport (Dhaka · BD)
+DEL — Indira Gandhi International Airport (New Delhi · IN)
+NRT — Narita International Airport (Tokyo · JP)
+JFK — John F Kennedy International Airport (New York · US)
+LHR — London Heathrow Airport (London · GB)
+DXB — Dubai International Airport (Dubai · AE)
+SIN — Singapore Changi International Airport (Singapore · SG)
+KUL — Kuala Lumpur International Airport (Kuala Lumpur · MY)
+BKK — Suvarnabhumi Airport (Bangkok · TH)
+CGK — Soekarno-Hatta International Airport (Jakarta · ID)
+PEK — Beijing Capital International Airport (Beijing · CN)
+ICN — Incheon International Airport (Seoul · KR)
+KTM — Tribhuvan International Airport (Kathmandu · NP)
+DOH — Hamad International Airport (Doha · QA)
+JED — King Abdulaziz International Airport (Jeddah · SA)
+IST — Istanbul Airport (Istanbul · TR)
+YYZ — Toronto Pearson International Airport (Mississauga · CA)
+SYD — Sydney Kingsford Smith International Airport (Sydney · AU)
+FRA — Frankfurt am Main International Airport (Frankfurt am Main · DE)
+CDG — Charles de Gaulle International Airport (Paris · FR)
+FCO — Leonardo Da Vinci (Fiumicino) International Airport (Rome · IT)
+MAD — Madrid Barajas International Airport (Madrid · ES)
+BOM — Chhatrapati Shivaji International Airport (Mumbai · IN)
+CCU — Netaji Subhash Chandra Bose International Airport (Kolkata · IN)
+MAA — Chennai International Airport (Chennai · IN)
+BLR — Bengaluru International Airport (Bangalore · IN)
+KIX — Kansai International Airport (Osaka · JP)
+
+AIRLINES: VA — Virgin Australia
+TK — Turkish Airlines
+SK — SAS
+NH — All Nippon Airways
+LX — Swiss
+LH — Lufthansa
+AI — Air India
+AF — Air France
+WY — Oman Air
+OS — Austrian Airlines
+LY — El Al
+BR — EVA Air
+UL — SriLankan Airlines
+SV — Saudia
+QR — Qatar Airways
+QF — Qantas
+KL — KLM
+FY — Fly Sky Airlines
+8M — Myanmar Airways International
+- — empty
+JL — Japan Airlines
+D7 — AirAsia
+PR — Philippine Airlines
+OD — Batik Air Malaysia
+3U — Sichuan Airlines
+INFO:     127.0.0.1:60069 - "POST /api/travel HTTP/1.1" 200 OK
